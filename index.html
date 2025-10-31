@@ -11,7 +11,7 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="site-header">
+  <header class="site-header" id="inicio">
     <div class="container header-content">
       <div class="header-text">
         <h1 class="name" aria-label="Nombre: AMADOU BOJANG">AMADOU BOJANG</h1>
@@ -30,6 +30,16 @@
     </div>
   </header>
 
+  <nav class="site-nav">
+    <div class="container">
+      <ul>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+
   <main class="container grid">
     <section class="card appear" style="--delay:0ms" aria-labelledby="about-title">
       <h2 id="about-title">Acerca de mí</h2>
@@ -41,6 +51,46 @@
       </p>
     </section>
 
+    <section class="card appear" style="--delay:120ms" id="proyectos" aria-labelledby="projects-title">
+      <h2 id="projects-title">Proyectos</h2>
+      <div class="projects">
+        <article class="project">
+          <h3>Portfolio personal</h3>
+          <p>Este propio sitio: diseño limpio azul/blanco, accesible y responsive.</p>
+          <a class="btn" href="#inicio">Ver</a>
+        </article>
+        <article class="project">
+          <h3>Ejemplo Web Estática</h3>
+          <p>Maquetación semántica con HTML y CSS moderno.</p>
+          <a class="btn" href="#">Demo</a>
+        </article>
+        <article class="project">
+          <h3>Mini Landing</h3>
+          <p>Landing page con llamada a la acción y animaciones suaves.</p>
+          <a class="btn" href="#">Demo</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="card appear" style="--delay:180ms" id="servicios" aria-labelledby="services-title">
+      <h2 id="services-title">Servicios</h2>
+      <ul class="tags">
+        <li>Maquetación web (HTML/CSS)</li>
+        <li>Webs estáticas rápidas</li>
+        <li>Optimización de accesibilidad</li>
+        <li>Soporte básico de tecnología</li>
+      </ul>
+    </section>
+
+    <section class="card appear" style="--delay:240ms" id="contacto" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contacto</h2>
+      <p>¿Te interesa colaborar conmigo? Escríbeme y te respondo pronto.</p>
+      <div class="cta">
+        <a class="btn" href="mailto:amadoufam24@gmail.com">Enviar email</a>
+        <a class="btn btn-outline" href="tel:+34624703270">Llamar</a>
+        <a class="btn btn-secondary" href="#" aria-disabled="true">Descargar CV (próximamente)</a>
+      </div>
+    </section>
     <section class="card appear" style="--delay:60ms" aria-labelledby="experience-title">
       <h2 id="experience-title">Experiencia laboral</h2>
       <ul class="timeline">
