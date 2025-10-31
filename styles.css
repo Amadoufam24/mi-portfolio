@@ -1,0 +1,217 @@
+:root {
+  --bg: #0f172a;
+  --card: #111827;
+  --text: #e5e7eb;
+  --muted: #94a3b8;
+  --primary: #22d3ee;
+  --accent: #38bdf8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: linear-gradient(180deg, var(--bg), #0b1022 60%);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 980px;
+  padding: 0 20px;
+  margin: 0 auto;
+}
+
+.site-header {
+  padding: 48px 0 24px;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  background: radial-gradient(1200px 400px at 20% -10%, rgba(34,211,238,0.15), transparent),
+              radial-gradient(1200px 400px at 80% -10%, rgba(56,189,248,0.12), transparent);
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.header-text {
+  flex: 1 1 auto;
+}
+
+.header-photo {
+  flex: 0 0 auto;
+}
+
+.avatar {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 999px;
+  border: 2px solid rgba(255,255,255,0.35);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.35), 0 0 0 10px rgba(34,211,238,0.08);
+  animation: float 6s ease-in-out infinite, reveal 700ms ease both;
+}
+
+.name {
+  font-size: 40px;
+  line-height: 1.1;
+  margin: 0 0 8px;
+  letter-spacing: 0.4px;
+}
+
+.role {
+  color: var(--muted);
+  margin: 0 0 16px;
+}
+
+.contact {
+  display: flex;
+  gap: 16px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  flex-wrap: wrap;
+}
+
+.contact a {
+  color: var(--text);
+  text-decoration: none;
+  border-bottom: 1px dashed rgba(255,255,255,0.25);
+}
+
+.contact a:hover {
+  color: var(--primary);
+  border-bottom-color: var(--primary);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 20px;
+  padding: 28px 0 40px;
+}
+
+.card {
+  grid-column: span 12;
+  background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02));
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 8px 28px rgba(0,0,0,0.25);
+  backdrop-filter: blur(4px);
+}
+
+.appear {
+  opacity: 0;
+  transform: translateY(10px);
+  animation: fadeInUp 600ms ease forwards;
+  animation-delay: var(--delay, 0ms);
+}
+
+.card h2 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  font-size: 22px;
+  color: var(--accent);
+}
+
+.timeline {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.timeline .item {
+  padding: 12px 0;
+  border-bottom: 1px dashed rgba(255,255,255,0.12);
+}
+
+.timeline .item:last-child {
+  border-bottom: 0;
+}
+
+.timeline h3 {
+  margin: 0 0 6px;
+  font-size: 18px;
+}
+
+.meta {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.tags li {
+  padding: 8px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(255,255,255,0.12);
+  background: rgba(255,255,255,0.04);
+}
+
+.languages {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 8px 16px;
+}
+
+.site-footer {
+  border-top: 1px solid rgba(255,255,255,0.08);
+  padding: 16px 0 32px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); box-shadow: 0 10px 30px rgba(0,0,0,0.35), 0 0 0 10px rgba(34,211,238,0.08); }
+  50% { transform: translateY(-8px); box-shadow: 0 14px 36px rgba(0,0,0,0.45), 0 0 0 14px rgba(34,211,238,0.10); }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes reveal {
+  from { opacity: 0; filter: saturate(0.8) blur(1px); }
+  to { opacity: 1; filter: saturate(1) blur(0); }
+}
+
+@media (min-width: 768px) {
+  .grid {
+    gap: 24px;
+  }
+  /* 2-col layout on tablet+ */
+  .card:nth-of-type(1) { grid-column: span 12; }
+  .card:nth-of-type(2) { grid-column: span 7; }
+  .card:nth-of-type(3) { grid-column: span 5; }
+  .card:nth-of-type(4) { grid-column: span 12; }
+}
+
+@media (min-width: 1024px) {
+  .name { font-size: 48px; }
+  .avatar { width: 180px; height: 180px; }
+}
+
+

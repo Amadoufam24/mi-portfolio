@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CV - AMADOU BOJANG</title>
+  <meta name="description" content="Currículum de AMADOU BOJANG">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <div class="header-text">
+        <h1 class="name" aria-label="Nombre: AMADOU BOJANG">AMADOU BOJANG</h1>
+        <ul class="contact" aria-label="Información de contacto">
+          <li>
+            <a href="tel:+34624703270" aria-label="Teléfono">+34 624 703 270</a>
+          </li>
+          <li>
+            <a href="mailto:amadoufam24@gmail.com" aria-label="Correo electrónico">amadoufam24@gmail.com</a>
+          </li>
+        </ul>
+      </div>
+      <div class="header-photo" aria-label="Foto de perfil">
+        <img class="avatar" src="IMG_2692.jpeg" alt="Foto de AMADOU BOJANG" loading="eager">
+      </div>
+    </div>
+  </header>
+
+  <main class="container grid">
+    <section class="card appear" style="--delay:0ms" aria-labelledby="about-title">
+      <h2 id="about-title">Acerca de mí</h2>
+      <p>
+        Soy una persona con muchas ganas de aprender y crecer en el mercado laboral. Vengo de Gambia y llevo dos años en España, donde me he formado y he mejorado mi español para tener más oportunidades.
+      </p>
+      <p>
+        Me considero alguien responsable, motivado y con capacidad de adaptación, con ilusión por seguir desarrollándome y aportar mi esfuerzo en cualquier trabajo.
+      </p>
+    </section>
+
+    <section class="card appear" style="--delay:100ms" aria-labelledby="education-title">
+      <h2 id="education-title">Formación</h2>
+      <ul class="timeline">
+        <li>
+          <div class="item">
+            <h3>Curso de Desarrollo Web</h3>
+            <p class="meta">Asociación SIC4Change · Septiembre 2025 – Diciembre 2025</p>
+          </div>
+        </li>
+        <li>
+          <div class="item">
+            <h3>Soldadura con Electrodo Revestido y TIG</h3>
+            <p class="meta">Centro formativo CIP Sebadal · 2024 · 680 horas</p>
+          </div>
+        </li>
+        <li>
+          <div class="item">
+            <h3>Curso de Animador/a Sociocultural con Mayores</h3>
+            <p class="meta">Instituto Superior de Intervención y Acción Social · Junio 2025</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="card appear" style="--delay:200ms" aria-labelledby="skills-title">
+      <h2 id="skills-title">Habilidades</h2>
+      <ul class="tags">
+        <li>Rápida capacidad de aprendizaje</li>
+        <li>Puntualidad y compromiso</li>
+        <li>Trabajo en equipo</li>
+        <li>Interés y motivación por seguir aprendiendo</li>
+      </ul>
+    </section>
+
+    <section class="card appear" style="--delay:300ms" aria-labelledby="languages-title">
+      <h2 id="languages-title">Idiomas</h2>
+      <ul class="languages">
+        <li><strong>Castellano:</strong> B2</li>
+        <li><strong>Inglés:</strong> B1</li>
+        <li><strong>Mandinga:</strong> Nativa</li>
+        <li><strong>Wollof:</strong> B2</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> AMADOU BOJANG</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
+

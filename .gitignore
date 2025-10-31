@@ -1,0 +1,30 @@
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Node / tooling (por si se añade luego)
+node_modules/
+dist/
+.build/
+.cache/
+
+# Editores
+.vscode/
+.idea/
+*.code-workspace
+
+# Log / temporales
+*.log
+*.tmp
+*.swp
+
+# Imágenes pesadas de trabajo (mantén las definitivas)
+# !Descomenta si quieres ignorar originales enormes
+# *.CR2
+# *.NEF
+# *.ARW
+
+# Sistema
+.DS_Store
